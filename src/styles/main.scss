@@ -1,0 +1,9 @@
+@use './base/reset';
+@use './base/variables';
+@use './utils/functions' as *;
+@use './utils/mixins' as *;
+@use './base/base';
+@use './base/slider';
+
+@use './blocks/header';
+@use './blocks/footer';

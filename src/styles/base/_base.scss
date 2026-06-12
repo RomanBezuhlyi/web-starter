@@ -1,0 +1,75 @@
+/* base/_base.scss */
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: var(--font-main);
+	color: var(--color-text);
+	background: var(--color-bg);
+}
+
+/* Посилання */
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+/* Списки */
+ul,
+ol {
+	list-style: none;
+	padding: 0;
+}
+
+/* Кнопки */
+button {
+	background: none;
+	border: none;
+	cursor: pointer;
+}
+
+/* Контейнери */
+[class$='__container'] {
+	width: 100%;
+	max-width: var(--container-width);
+	margin-inline: auto;
+	padding-inline: var(--container-padding);
+}
+
+body.lock {
+	overflow: hidden;
+}
+
+[data-animate] {
+	opacity: 0;
+	transition: all 0.8s ease;
+	will-change: transform, opacity;
+}
+
+/* вниз → вгору */
+[data-animate='fade-up'] {
+	transform: translateY(40px);
+}
+
+/* вгору → вниз */
+[data-animate='fade-down'] {
+	transform: translateY(-40px);
+}
+
+/* зліва → вправо */
+[data-animate='fade-right'] {
+	transform: translateX(-40px);
+}
+
+/* справа → вліво */
+[data-animate='fade-left'] {
+	transform: translateX(40px);
+}
+
+/* активний стан */
+[data-animate].is-visible {
+	opacity: 1;
+	transform: translate(0, 0);
+}

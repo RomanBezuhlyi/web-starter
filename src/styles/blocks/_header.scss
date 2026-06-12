@@ -1,0 +1,5 @@
+@use '../utils' as *;
+.logo {
+	color: var(--color-primary);
+	font-size: rems(48);
+}

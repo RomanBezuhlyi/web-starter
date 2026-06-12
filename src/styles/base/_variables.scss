@@ -1,0 +1,22 @@
+:root {
+	/* Colors */
+	--color-primary: #4f46e5;
+	--color-secondary: #06b6d4;
+	--color-text: #1f2937;
+	--color-bg: #ffffff;
+
+	/* Typography */
+	--font-main: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+	--font-size-base: 16px;
+
+	/* Spacing */
+	--container-width: 1200px;
+	--container-padding: 15px;
+
+	/* Transition */
+	--transition-default: 0.3s ease;
+
+	/* Viewport sizes */
+	--mobile: 767px;
+	--tablet: 990px;
+}
